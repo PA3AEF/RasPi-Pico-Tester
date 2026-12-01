@@ -1,0 +1,31 @@
+# Python
+
+__pycache__/
+*.pyc
+
+# VSCode
+
+.vscode/
+
+# KiCad
+
+*-backups/
+*.kicad_prl
+
+# HFSS
+
+*.aedtresults/
+
+# Generated Manufacturing Files
+
+Electronics/Manufacturing/Gerbers/
+Electronics/Manufacturing/Drill/
+
+# Generated Mechanical Files
+
+Mechanical/STL/
+
+# Windows
+
+Thumbs.db
+desktop.ini
