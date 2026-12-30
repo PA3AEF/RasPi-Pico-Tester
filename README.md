@@ -8,7 +8,7 @@ Tester for Rasberry Pi Pico
 - [ ] Design
 - [ ] Prototype
 - [ ] Testing
-- [ ] Release
+- [X] Release
 
 ## Structure
 
